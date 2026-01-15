@@ -1,0 +1,52 @@
+.splash-container {
+  position: fixed; /* Keeps it on top of everything */
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  z-index: 9999;
+}
+
+.logo-wrapper {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.whatsapp-logo {
+  width: 80px;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+.welcome-text {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #54656f;
+  font-weight: 400;
+  font-size: 1.5rem;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(0.95); opacity: 0.8; }
+}
+
+.splash-footer {
+  position: absolute;
+  bottom: 40px;
+  text-align: center;
+  color: #8696a0;
+}
+
+.meta-text {
+  letter-spacing: 2px;
+  color: #25d366;
+  margin: 0;
+}

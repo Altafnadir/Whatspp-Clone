@@ -1,0 +1,16 @@
+.sidebar {
+  width: 25%;
+  background-color: #ededed;
+  padding: 20px;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.sidebar h2 {
+  color: #075e54;
+  margin-bottom: 20px;
+}
+
+.sidebar p {
+  color: #333;
+}
